@@ -1,0 +1,13 @@
+# Системні файли Windows
+Thumbs.db
+Desktop.ini
+
+# Тимчасові файли
+*.log
+*.tmp
+
+# Залежності Node.js
+node_modules/
+
+# Зібрані файли проєктів
+dist/
