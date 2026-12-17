@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+  <meta charset="UTF-8" >
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+
+  <title> Про сайт - Кімнатні рослини </title>
+
+  <meta name="description" content="Інформація про каталог кімнатних рослин, способи догляду та майбутні апдейти." >
+
+  <link rel="icon" href="./favicon.ico">
+
+  <!-- < link rel="stylesheet" href="./styles/style.css" /> -->
+
+  <!-- <script defer src="./scripts/main.js"></script> -->
+
+</head>
+
+<body>
+
+  <header class="site-header">
+   <p>Каталог кімнатних рослин</p>
+
+  <nav class="site-navigation" aria-label="Основна навігація">
+    <ul>
+      <li> <a href="./index.html"> Каталог рослин </a> </li>
+      <li> <a href="./details.html"> Деталі про рослин </a> </li>
+      <li> <a href="./about.html" aria-current="page"> Про проект </a> </li>
+    </ul>
+  </nav>
+  </header>
+
+  <main>
+
+    <h1> Про сайт </h1>
+
+    <section id="description" class="plant-description"> 
+      <h2> Мета створення каталогу </h2>
+
+      <p> Цей каталог створювався з метою спрощення пошуку інформації
+          користувачам інтернету про кімнатні рослини та правильний догляд за ними </p>
+
+      <p> На сторінці можна переглянути посезонну інформацію про вимоги до освітлення, 
+          частоту поливу кожної рослини, максимальну висоту рослини
+          та чи безпечна вона для домашніх тварин, а саме для котів і собак </p>
+
+    </section>
+
+    <section id="directory" class="plant-directory"> 
+        <h2> Довідник по користуванню каталогом </h2>
+        <ol>
+            <li> Відкрийте сторінку каталогу домашніх рослин </li>
+            <li> Оберіть рослину, про яку ви хочете переглянути інформацію </li>
+            <li> Перейдіть за її назвою на сторінку детальної інформації </li>
+            <li> Ознайомтеся з її характеристами та рекомендаціями за її доглядом </li>
+            <li> Використовуйте прочитану інформацію з користю для вашої рослини </li>
+        </ol>
+    
+    </section>
+
+    <section id="oppotunity" class="plant-oppotunity">
+      <h2> Подальший розвиток каталогу </h2>
+      <ul> 
+        <li> Форма авторизації на сторінці </li>
+        <li> Пошук за назвою рослини </li>
+        <li> Динамічне відображення інформації про вибрану рослину </li>
+      </ul>
+
+      
+    </section>
+
+    <section id="care-instruction" class="plant-care-instruction"> 
+      <h2> Інструкція з доглядом у відеоформаті </h2>
+
+      <p> Відео надає вам наочну ознайомчу інформацію з тим,
+          як правильно поливати, з якою частотою, 
+          при якому освітленні найкраще утримувати рослину тощо </p>
+
+          <video controls
+          preload="metadata"
+          width="600"
+          height="300">
+        
+          <source src="./media/how-to-care.webp" type="video/webp">
+          <source src="./media/how-to-care.mp4" type="video/mp4">
+
+          <track kind="captions"
+          src="./media/how-to-care-uk.vtt"
+          srclang="uk"
+          label="Субтитри"
+          default> 
+
+          Ваш браузер не підтримує відтворення даного відео
+
+        </video> 
+
+    </section>
+
+    <section id="questions" class="plant-questions"> 
+        <h2> Часті запитання </h2>
+
+        <details name="faq"> 
+          <summary> З якою періодичністю слід поливати рослини? </summary>  
+          <p> Частота поливу рослини не є якимось сталим числовим значенням, 
+              вона змінюється в залежності від виду рослини, температури, 
+              освітлення та вологості грунту </p>
+        </details>
+
+        <details name="faq">
+          <summary> Чому варто враховувати освітлення? </summary>
+          <p> Потреба у світлі є індивідцальним показником для кожної рослини. 
+              Невідповідне освітлення негативно впливає на ріст і розвиток рослини </p>
+        </details>
+
+        <details name="faq">
+          <summary> Чи всі рослини з представлених в каталозі безпечні для тварин? </summary>
+          <p> Ні, не кожна з рослин є безпечною для тварин, першочергово для котів і собак,
+              тому що кожна рослина має свою чутливість до деяких речовин,
+              які містять певні види рослин. 
+              Тому перед покупкою треба перевірити її безпечність </p>
+        </details>
+        </section>
+
+        <section> 
+          <h2> Контакт автора </h2>
+
+          <address> 
+            <p> Автор проекту: Кондратенко Роман </p>
+
+            <p> 
+              Для зворотного звязку
+              <a href="mailto:romank@gmail.com"></a>
+            </p>
+
+          </address>
+        </section>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+
+    <h2> Контакт </h2>
+
+    <p> Кондратенко Роман </p>
+
+    <p>
+
+    Email: <a href="mailto:romank@gmail.com"> romank@gmail.com </a>
+
+    </p>
+
+    <small>&copy; 2026 — Каталог кімнатних рослин.</small>
+
+  </footer>
+
+</body>
+
+</html>
+
